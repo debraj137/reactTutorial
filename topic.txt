@@ -32,10 +32,59 @@ a) useFetch b)useWindowResize c)useRef d)useCallback e)useMemo
 8)React Hook Form 9)React Query 10)ShoppingCart 11)React Firebase Auth 12)Redux Toolkit 13)React with Zustand 14)ReactJs Testing 15)Mern Stack App
 
 
-
-
-
-
+//////////////////Timestamp///////////////////////////////////
+00:00 Introduction
+05:15 ES6 Concept introduction
+09:03 Template Literals
+11:00 Ternary Operators
+14:21 Object and Array Destructuring
+20:05 Default Parameters, Spread Operators and Rest Parameters
+27:03 ES6 Array Methods
+40:32 async await API Call Example
+44:55 Installing React App using create React App and Vite
+59:00 Class Based Components
+01:04:10 Functional Components
+01:07:55 Nested Components
+01:13:50 List and Keys
+01:17:15 Props
+01:25:20 Styling React Apps
+01:32:55 Conditional Statements
+01:40:00 state and SetState
+01:47:50 Lifecycle Methods in Class Component
+02:01:30 useState Hook
+02:06:40 useEffect Hook and manage dependency Logics
+02:15:50 data Fetching using useEffect
+02:23:20 manage Loading state
+02:27:33 useContext and React Context API
+02:45:15 useReducer Hook
+02:59:59 Todo List using Material UI
+03:28:52 Form Handling
+03:37:00 Form Submission
+03:50:25 Dynamic Form Creation
+04:16:35 React Router DOM Introduction
+04:18:00 BrowserRouter
+04:20:20 Routes/Switch and Route Component
+04:22:15 useNavigation Hook
+04:24:00 Link Component
+04:25:15 Dynamic Route Page
+04:28:00 useParams Hook
+04:29:00 useLocation Hook
+04:30:28 not-found page Logic 
+04:32:00 Common Layout using outlet Component
+04:38:00 useRoutes Hook Creation
+04:44:54 useFetch custom Hook
+04:57:00 useWindowResize custom Hook
+05:03:40 React Hook Form
+05:16:15 useRef Hook
+05:23:10 useMemo Hook
+05:31:43 useCallback
+05:37:13 React Query/Tanstack Query
+05:50:44 ShoppingCart
+07:25:30 React Firebase Auth
+08:35:50 Redux Toolkit
+09:38:30 React with Zustand
+09:57:25 unit Testing using jest and React Testing library
+11:01:40 MERN Stack task management App
 
 
 

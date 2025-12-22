@@ -1,0 +1,48 @@
+1) ES6 Key Concepts
+----------------------------------
+a) Logical && and Logical OR b) Template Literals c) Object and Array d) Destructuring e) Default Parameters f) Spread Operator g) Rest Parameters
+h) ES6 Methods: Map, Filter, Find, Some, Every, FindIndex i) Async Await API Call
+
+2) React Fundamentals
+---------------------------------------------
+a) Install React App(Vite/ Create React App) b) Class and Functional Components c) Styling React Apps d) State and SetState e) Props 
+f) Lifecycle Methods g) List and Keys h) Conditional Rendering
+
+3) React Essential Hooks
+-----------------------------------------------
+a) useState b) useEffect c) Date Fetching d) Managing Loading State e) Context API f) useContext g) useReducer
+
+4) Todo App using Material UI
+---------------------------------------
+
+5) Forms
+--------------------------------------
+a) Event Handling b) Creating Forms c) Form Submission d) Dynamic Form Creation
+
+6) React Router DOM
+-----------------------------------------
+a) React Router DOM Basics b) Creating Routes c)Navigation d)Link Component e)Nested Component and Outlet Overview f)Dynamic Page Handling 
+g) useParams h)useLocation i)useRoutes Hook
+
+
+7) Custom and Advanced Hooks
+-------------------------------------
+a) useFetch b)useWindowResize c)useRef d)useCallback e)useMemo
+
+8)React Hook Form 9)React Query 10)ShoppingCart 11)React Firebase Auth 12)Redux Toolkit 13)React with Zustand 14)ReactJs Testing 15)Mern Stack App
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -12,9 +12,9 @@ function App() {
   return (
     <div>
       <h1>ReactJs Concepts 2024</h1>
-      <ClassBasedComponent/>
+      {/* <ClassBasedComponent/> */}
       {/* <FunctionalComponent/> */}
-      {/* <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/> */}
+      <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/>
     </div>
   )
 }

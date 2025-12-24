@@ -2,13 +2,15 @@ import ProductItem from "./components/product-item"
 import "./style.css"
 
 function ProductList(props){
+    const flag = false;
     console.log(props)
     const {name, city,dummyProductData} = props
     return (
         <div>
             <h3 className="title">ECommerce Project</h3>
             {/* <ProductItem/> */}
-            <h4>{name} lives in {city}</h4>
+            {flag ?  <h4>{name} lives in {city}</h4> : <h4>Hello World</h4>}
+           
             <ul>
                 {
                     dummyProductData.map((item, index)=>(

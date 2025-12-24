@@ -8,13 +8,13 @@ import ProductList from './components/products'
 
 function App() {
   const [count, setCount] = useState(0)
-
+  const dummyProductData = ['Apple Watch','MacBook','IPad']
   return (
     <div>
       <h1>ReactJs Concepts 2024</h1>
       {/* <ClassBasedComponent/>
       <FunctionalComponent/> */}
-      <ProductList/>
+      <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/>
     </div>
   )
 }

@@ -2,10 +2,11 @@ function ButtonComponent(){
     return <button>Click</button>
 }
 
-function ProductItem(){
+function ProductItem(props){
+    console.log(props)
     return (
-        <div>
-            <p>Product 1</p>
+        <div >
+            <p key={props.key}>{props.singleProductItem}</p>
             <ButtonComponent/>
         </div>
     )

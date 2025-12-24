@@ -6,7 +6,7 @@ function ProductList(props){
     const {name, city,dummyProductData} = props
     return (
         <div>
-            <h3>ECommerce Project</h3>
+            <h3 className="title">ECommerce Project</h3>
             {/* <ProductItem/> */}
             <h4>{name} lives in {city}</h4>
             <ul>

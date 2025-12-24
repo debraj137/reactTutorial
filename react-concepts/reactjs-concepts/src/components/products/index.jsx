@@ -1,5 +1,5 @@
 import ProductItem from "./components/product-item"
-
+import "./style.css"
 
 function ProductList(props){
     console.log(props)

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import ProductItem from "./components/product-item"
 import "./style.css"
 
@@ -9,6 +9,10 @@ function ProductList(props){
     function handleToggleText(){
         setFlag(!flag)
     }
+
+    useEffect(()=>{
+        console.log('run only once at page load')
+    },[]) //run only once at page load if dependency array is empty
     console.log(props)
     const {name, city,dummyProductData} = props
     return (

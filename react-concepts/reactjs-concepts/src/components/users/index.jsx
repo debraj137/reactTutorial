@@ -3,15 +3,19 @@ import { useEffect, useState } from "react"
 export default function Users(){
 
     const [usersList, setUsersList] = useState([]);
+    const [pending, setPending] = useState(false);
     async function fetchUsers() {
         try {
+            setPending(true);
             const apiResponse = await fetch("https://dummyjson.com/users");
             const result = await apiResponse.json();
-            console.log(result);
+            console.log(result);            
             if (result.users) {
-                setUsersList(result.users)
+                setUsersList(result.users);
+                setPending(false);
             } else {
-                setUsersList([])
+                setUsersList([]);
+                setPending(false);
             }
         } catch (error) {
             console.log(error);
@@ -19,13 +23,19 @@ export default function Users(){
         }
     }
 
-    useEffect(()=>{
+    function handleFetchListOfUsers(){
         fetchUsers();
+    }
+
+    useEffect(()=>{
+        // fetchUsers();
     },[])
     console.log('usersList',usersList);
+    if(pending) return <h1>Fetching Users, Please wait....</h1>
     return (
         <div>
             <h1>All User List</h1>
+            <button onClick={handleFetchListOfUsers}>Fetch Users List</button>
             <ul>
                 {
                     usersList && usersList.length > 0 ?

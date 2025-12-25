@@ -5,6 +5,7 @@ import './App.css'
 import ClassBasedComponent from './components/class-based-component'
 import FunctionalComponent from './components/functional-component'
 import ProductList from './components/products'
+import Users from './components/users'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -14,7 +15,8 @@ function App() {
       <h1>ReactJs Concepts 2024</h1>
       {/* <ClassBasedComponent/> */}
       {/* <FunctionalComponent/> */}
-      <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/>
+      {/* <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/> */}
+      <Users/>
     </div>
   )
 }

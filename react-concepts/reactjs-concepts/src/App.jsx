@@ -6,6 +6,8 @@ import ClassBasedComponent from './components/class-based-component'
 import FunctionalComponent from './components/functional-component'
 import ProductList from './components/products'
 import Users from './components/users'
+import ContextButtonComponent from './components/context-concept/button'
+import ContextTextComponent from './components/context-concept/text'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -16,7 +18,9 @@ function App() {
       {/* <ClassBasedComponent/> */}
       {/* <FunctionalComponent/> */}
       {/* <ProductList name = 'dev' city='delhi' dummyProductData = {dummyProductData}/> */}
-      <Users/>
+      {/* <Users/> */}
+      <ContextButtonComponent/>
+      <ContextTextComponent/>
     </div>
   )
 }

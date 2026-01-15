@@ -9,6 +9,7 @@ import RecipeDetailsPage from './pages/recipe-details'
 import NotFoundPage from './pages/not-found'
 import Layout from './components/layout'
 import ReactHookFormExamplePage from './pages/react-hook-form-example'
+import Hooks from './pages/hooks'
 
 function CustomRoutes() {
   const element = useRoutes([
@@ -31,6 +32,10 @@ function CustomRoutes() {
     {
       path: "/react-hook-form",
       element: <ReactHookFormExamplePage />,
+    },
+    {
+      path: "/hooks",
+      element: <Hooks />,
     },
     // {
     //   path: "/react-hook-form",
@@ -77,7 +82,7 @@ function App() {
         </Route>
         <Route path='*' element={<NotFoundPage />} />
       </Routes> */}
-       <CustomRoutes />
+      <CustomRoutes />
     </div>
   )
 }

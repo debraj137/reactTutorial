@@ -11,6 +11,7 @@ import Layout from './components/layout'
 import ReactHookFormExamplePage from './pages/react-hook-form-example'
 import Hooks from './pages/hooks'
 import UseMemoExample from './pages/useMemo'
+import UseCallbackExample from './pages/useCallback'
 
 function CustomRoutes() {
   const element = useRoutes([
@@ -41,6 +42,10 @@ function CustomRoutes() {
     {
       path: "/memo",
       element: <UseMemoExample />,
+    },
+    {
+      path: "/callback",
+      element: <UseCallbackExample />,
     },
     // {
     //   path: "/react-hook-form",

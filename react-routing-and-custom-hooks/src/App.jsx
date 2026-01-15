@@ -8,6 +8,7 @@ import { Link, Route, Routes, useNavigate, useRoutes } from 'react-router-dom'
 import RecipeDetailsPage from './pages/recipe-details'
 import NotFoundPage from './pages/not-found'
 import Layout from './components/layout'
+import ReactHookFormExamplePage from './pages/react-hook-form-example'
 
 function CustomRoutes() {
   const element = useRoutes([
@@ -26,6 +27,10 @@ function CustomRoutes() {
     {
       path: "*",
       element: <NotFoundPage />,
+    },
+    {
+      path: "/react-hook-form",
+      element: <ReactHookFormExamplePage />,
     },
     // {
     //   path: "/react-hook-form",
@@ -58,12 +63,12 @@ function App() {
 
   return (
     <div>
-      <h1>React Routing, Custom Hooks and more</h1>
-      <div>
+      {/* <h1>React Routing, Custom Hooks and more</h1> */}
+      {/* <div>
         <Link to={"/recipe-list"}>Alternative way to navigate to recipe list page</Link>
       </div>
       <button onClick={() => navigate("/home/recipe-list")}>Recipe List</button>
-      <button onClick={() => navigate("/home/comments-list")}>Comments List</button>
+      <button onClick={() => navigate("/home/comments-list")}>Comments List</button> */}
       {/* <Routes>
         <Route path='/home' element={<Layout/>} >
           <Route path='recipe-list' element={<RecipeList />}></Route>
